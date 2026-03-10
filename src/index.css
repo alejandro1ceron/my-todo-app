@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  /* Color base: un blanco papel o gris muy clarito */
+  background-color: #f8fafc; 
+  
+  /* Creamos la cuadrícula con dos degradados lineales */
+  background-image: 
+    linear-gradient(rgba(121, 163, 236, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(121, 163, 236, 0.2) 1px, transparent 1px);
+  
+  /* Tamaño de los cuadros (25px x 25px) */
+  background-size: 25px 25px;
+  
+  min-height: 100vh;
+}
