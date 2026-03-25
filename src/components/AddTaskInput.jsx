@@ -1,4 +1,4 @@
-import { useState, useRef } from "react"; // 🆕 Importamos useRef
+import { useState, useRef } from "react"; //  Importamos useRef
 
 function AddTaskInput({ onAdd }) {
   const [input, setInput] = useState("");
@@ -22,7 +22,7 @@ function AddTaskInput({ onAdd }) {
     <div className="bg-white rounded-lg shadow-md p-4 mb-6">
       <div className="flex gap-2 mb-4">
         <input
-          ref={inputRef} // 🆕 Conectamos la referencia al input real
+          ref={inputRef} //  Conectamos la referencia al input real
           type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
